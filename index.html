@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DriftLane</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="garage.css">
+</head>
+
+<body>
+
+  <!-- Arkaplan -->
+  <div class="bg"></div>
+  <div class="overlay"></div>
+
+      <!-- ================= GARAGE SCREEN ================= -->
+<div id="garageScreen" class="garage">
+
+    <!-- BACKGROUND LIGHTS -->
+    <div class="garageLights"></div>
+
+    <!-- TOP BAR -->
+    <div class="garageTop">
+
+        <button id="garageBackBtn">← BACK</button>
+
+         <!-- ORTAK HUD COIN -->
+  <div class="hudCoin">
+      <img src="car/coin.png">
+      <span id="garageCoinText">0</span>
+  </div>
+
+    </div>
+
+    <!-- CAR DISPLAY -->
+    <div class="carShowArea">
+
+        <button class="arrow left" id="carLeft">‹</button>
+
+        <div class="carCard">
+
+            <img id="garageCarImg" src="car/car1.png">
+
+            <h2 id="carName">Starter</h2>
+
+            <p id="carBonus">+10 SCORE</p>
+
+            <div id="carPrice">FREE</div>
+
+        </div>
+
+        <button class="arrow right" id="carRight">›</button>
+
+    </div>
+
+    <!-- ACTION -->
+    <button id="garageActionBtn">SELECT</button>
+
+</div>
+
+  <!-- ANA MENÜ -->
+  <div class="menu" id="menu">
+
+    <!-- ÜST BAR -->
+    <div class="topBar">
+
+      <div class="coinBox">
+        <img src="car/coin.png" alt="">
+        <span id="coins">0</span>
+      </div>
+
+    </div>
+
+    <!-- Logo -->
+    <div class="logo">
+
+      <h1>
+        <span style="color: white;">DRIFT</span>
+        <span>LANE</span>
+      </h1>
+
+      <p>HIGH SPEED TRAFFIC RUNNER</p>
+
+    </div>
+
+    <!-- PLAY -->
+    <button class="playBtn" id="playBtn">
+      ▶ PLAY
+    </button>
+
+    <!-- Menü -->
+    <div class="menuButtons">
+
+      <button class="menuBtn garageBtn">
+        🚗 GARAGE
+      </button>
+
+      <button class="menuBtn settingsBtn">
+        ⚙ SETTINGS
+      </button>
+
+    </div>
+
+
+    <!-- Best Score -->
+    <div class="bestCard">
+
+      <span>BEST SCORE</span>
+
+      <h2 id="bestScore">
+        0
+      </h2>
+
+    </div>
+
+  </div>
+
+  <!-- GAME -->
+
+  <canvas id="gameCanvas"></canvas>
+
+  <!-- HUD -->
+
+  <div id="hud">
+
+    <div class="dash"></div>
+
+    <div class="steering-area">
+
+      <img id="steeringUI" src="car/direksiyon.png">
+
+    </div>
+
+  </div>
+
+  <script src="game.js"></script>
+  <script src="garage.js"></script>
+
+</body>
+
+</html>
